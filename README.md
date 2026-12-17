@@ -1,16 +1,14 @@
-## Hi there 👋
+## Hi, I'm Rajib 👋
 
-<!--
-**Rajib-OPPO/Rajib-OPPO** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm the Retail Image Development (RID) Manager at **OPPO Bangladesh**, leading terminal construction & design, display management, supplier/materials management, and financial billing across OPPO Brand Shops, Special Zones, and Storefronts.
 
-Here are some ideas to get you started:
+### What I work on
+- 🏬 Retail image development for OPPO brand shops nationwide
+- 🤖 AI automation for retail operations — purchase orders, purchase log sync, vendor payments, display audits
+- 📊 Data-driven retail execution and reporting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently learning
+- 🎓 AiBP — Artificial Intelligence for Business Professionals, IBA, University of Dhaka
+- 🧠 Agentic AI and AI workflows for managers
+
+*Building smarter retail operations with AI.*
